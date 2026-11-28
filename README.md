@@ -4,4 +4,4 @@ I build software in Redmond, Washington, a long way from Jamshedpur where I grew
 
 The products I remember most are the ones that reached people who actually used them. Alexa Hands-Free shipped to about five million users, which still surprises me; I hold a patent for notifications that ended up inside Samsung. Before Microsoft there was Meta, and before that Amazon, and before that Samsung in Noida, which is where the whole thing started.
 
-I keep a [blog](https://dutta14.github.io/blog) and a [portfolio](https://dutta14.github.io) if you want the longer version.
+I keep a [blog](https://anindya.dev/blog/) and a [portfolio](https://anindya.dev/) if you want the longer version.
